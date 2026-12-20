@@ -1,0 +1,209 @@
+Gabriel v12.80 — efectos MP3
+Grabaciones y efectos de Freesound, bajo las licencias indicadas.
+Adaptaciones: recorte, ecualización, nivelación y, en bucles, fundido cruzado.
+
+engine.mp3 — Car Engine Loop by qubodup
+Autor: qubodup
+Fuente: https://freesound.org/people/qubodup/sounds/147242/
+Licencia: https://creativecommons.org/licenses/by/4.0/
+
+engineHigh.mp3 — Revving_2.ogg by FreeCarSoundsGaming
+Autor: FreeCarSoundsGaming
+Fuente: https://freesound.org/people/FreeCarSoundsGaming/sounds/535040/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+engineStart.mp3 — Car Go Fast! by Beetlemuse
+Autor: Beetlemuse
+Fuente: https://freesound.org/people/Beetlemuse/sounds/678961/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+turboOn.mp3 — Turbo Spooling and Blow Off.WAV by EwanPenman11
+Autor: EwanPenman11
+Fuente: https://freesound.org/people/EwanPenman11/sounds/659544/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+turbo.mp3 — Turbo Spooling and Blow Off.WAV by EwanPenman11
+Autor: EwanPenman11
+Fuente: https://freesound.org/people/EwanPenman11/sounds/659544/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+turboOff.mp3 — Slips air release v1 by mcpable
+Autor: mcpable
+Fuente: https://freesound.org/people/mcpable/sounds/131934/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+farm.mp3 — Forest birds - ambient seamless loop by Magnesus
+Autor: Magnesus
+Fuente: https://freesound.org/people/Magnesus/sounds/723913/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+night.mp3 — Night Ambience Country by KikeVilaplana
+Autor: KikeVilaplana
+Fuente: https://freesound.org/people/KikeVilaplana/sounds/583855/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+rain.mp3 — Rain in Munich Westpark by myLoop
+Autor: myLoop
+Fuente: https://freesound.org/people/myLoop/sounds/849800/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+road.mp3 — car driving along gravel road cu blyth 21 6 12.flac by TRP
+Autor: TRP
+Fuente: https://freesound.org/people/TRP/sounds/577501/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+wind.mp3 — Car Strong Wind Noise.mp3 by FunWithSound
+Autor: FunWithSound
+Fuente: https://freesound.org/people/FunWithSound/sounds/439242/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+fire.mp3 — fire crackling loop.wav by soundofsong
+Autor: soundofsong
+Fuente: https://freesound.org/people/soundofsong/sounds/650574/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+step.mp3 — Left Grass/Grassy Footstep 4 by Ali_6868
+Autor: Ali_6868
+Fuente: https://freesound.org/people/Ali_6868/sounds/384863/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+step2.mp3 — Right Grass/Grassy Footstep 2 by Ali_6868
+Autor: Ali_6868
+Fuente: https://freesound.org/people/Ali_6868/sounds/384867/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+stepStone.mp3 — Footsteps_Gravel+Dirt_1 by Joao_Janz
+Autor: Joao_Janz
+Fuente: https://freesound.org/people/Joao_Janz/sounds/571955/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+stepWood.mp3 — Footsteps on Wood by snakebarney
+Autor: snakebarney
+Fuente: https://freesound.org/people/snakebarney/sounds/138123/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+water.mp3 — Watering with a Watering Can.mp3 by Bricklover
+Autor: Bricklover
+Fuente: https://freesound.org/people/Bricklover/sounds/532890/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+dig.mp3 — Shovel_dirt.wav by dr19
+Autor: dr19
+Fuente: https://freesound.org/people/dr19/sounds/353907/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+brush.mp3 — Washing and scrubbing.wav by Kuvainraastaja
+Autor: Kuvainraastaja
+Fuente: https://freesound.org/people/Kuvainraastaja/sounds/337769/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+leaf.mp3 — Rustling Leaves.wav by FunWithSound
+Autor: FunWithSound
+Fuente: https://freesound.org/people/FunWithSound/sounds/406099/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+mud.mp3 — Mud Splash by adiantheman
+Autor: adiantheman
+Fuente: https://freesound.org/people/adiantheman/sounds/841538/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+stone.mp3 — Stone hit by CamoMano
+Autor: CamoMano
+Fuente: https://freesound.org/people/CamoMano/sounds/431019/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+click.mp3 — Button_Click1 by BaggoNotes
+Autor: BaggoNotes
+Fuente: https://freesound.org/people/BaggoNotes/sounds/721502/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+coin.mp3 — Coin Jingling by chridopher
+Autor: chridopher
+Fuente: https://freesound.org/people/chridopher/sounds/713447/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+success.mp3 — GASP_Chimes_Success_3.wav by Rob_Marion
+Autor: Rob_Marion
+Fuente: https://freesound.org/people/Rob_Marion/sounds/541980/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+level.mp3 — victory chime by 1bob
+Autor: 1bob
+Fuente: https://freesound.org/people/1bob/sounds/717771/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+door.mp3 — Wooden door open-close by Ryding
+Autor: Ryding
+Fuente: https://freesound.org/people/Ryding/sounds/125958/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+cow.mp3 — COW_MOO by calebmills99
+Autor: calebmills99
+Fuente: https://freesound.org/people/calebmills99/sounds/867553/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+pig.mp3 — Pig Grunt by qubodup
+Autor: qubodup
+Fuente: https://freesound.org/people/qubodup/sounds/442907/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+sheep.mp3 — bah bala oveja/baa bleat sheep.WAV by SergioJbs
+Autor: SergioJbs
+Fuente: https://freesound.org/people/SergioJbs/sounds/669872/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+hen.mp3 — chicken.wav by JhennaSide
+Autor: JhennaSide
+Fuente: https://freesound.org/people/JhennaSide/sounds/455905/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+duck.mp3 — Duck Quack by gibarroule
+Autor: gibarroule
+Fuente: https://freesound.org/people/gibarroule/sounds/365133/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+goose.mp3 — geese honking honk by mycompasstv
+Autor: mycompasstv
+Fuente: https://freesound.org/people/mycompasstv/sounds/583856/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+quail.mp3 — Crickets&amp;Quail.WAV by Ornery
+Autor: Ornery
+Fuente: https://freesound.org/people/Ornery/sounds/233346/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+dog.mp3 — dog bark.wav by fennelliott
+Autor: fennelliott
+Fuente: https://freesound.org/people/fennelliott/sounds/347364/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+error.mp3 — Error Sound by HipsterTypist
+Autor: HipsterTypist
+Fuente: https://freesound.org/people/HipsterTypist/sounds/527491/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+crash.mp3 — Collision by qubodup
+Autor: qubodup
+Fuente: https://freesound.org/people/qubodup/sounds/332058/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+milk.mp3 — Pouring milk into can by hz37
+Autor: hz37
+Fuente: https://freesound.org/people/hz37/sounds/792302/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+select.mp3 — GASP_UI_Pop_1.wav by Rob_Marion
+Autor: Rob_Marion
+Fuente: https://freesound.org/people/Rob_Marion/sounds/541993/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+reject.mp3 — GASP_UI_Reject.wav by Rob_Marion
+Autor: Rob_Marion
+Fuente: https://freesound.org/people/Rob_Marion/sounds/542040/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
+chime.mp3 — GASP_Chimes_Success_2.wav by Rob_Marion
+Autor: Rob_Marion
+Fuente: https://freesound.org/people/Rob_Marion/sounds/541981/
+Licencia: http://creativecommons.org/publicdomain/zero/1.0/
+
